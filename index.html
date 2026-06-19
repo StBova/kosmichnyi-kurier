@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Космічний кур’єр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+    <header>
+        <h1>Космічний кур’єр</h1>
+        <p>Керуй кораблем, збирай енергію та уникай астероїдів</p>
+    </header>
+
+    <div class="panel">
+        <div>Рахунок: <span id="score">0</span></div>
+        <div>Життя: <span id="lives">3</span></div>
+        <div>Рекорд: <span id="best-score">0</span></div>
+    </div>
+
+    <div id="game-area">
+        <div id="ship"></div>
+
+        <div id="start-screen" class="screen">
+            <h2>Готовий до польоту?</h2>
+            <p>Натисни «Почати гру» або клавішу Space</p>
+            <button onclick="startGame()">Почати гру</button>
+        </div>
+
+        <div id="game-over-screen" class="screen hidden">
+            <h2>Місію завершено</h2>
+            <p>Корабель отримав критичні пошкодження</p>
+            <p>Твій рахунок: <span id="final-score">0</span></p>
+            <p>Рекорд: <span id="final-best-score">0</span></p>
+            <button onclick="restartGame()">Спробувати ще раз</button>
+        </div>
+    </div>
+
+    <div class="info">
+        <p><b>Керування:</b> W A S D або стрілки — рух корабля</p>
+        <p><b>Мета:</b> збирати жовті кристали та уникати астероїдів.</p>
+        <p><b>Ускладнення:</b> кожні 100 очок астероїди стають швидшими та з’являються частіше.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
